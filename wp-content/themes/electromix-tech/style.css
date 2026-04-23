@@ -1,0 +1,37 @@
+/*
+Theme Name: Electromix Tech
+Theme URI: https://sellerthemes.com/electromix-tech-free/
+Author: Seller Themes
+Author URI: https://sellerthemes.com/
+Description: Electromix Tech is the ultimate ecommerce multipurpose WordPress theme for online stores. Whether you're selling clothing, electronics, garments, furniture, gadgets, beauty products & all types of store/website. With Electromix Tech, you can create a stunning and professional looking online store in just a few clicks, It offers a customizable design, mobile-friendly interface, SEO optimization, Fully WooCommerce integration, one-click demo import, and fast loading times. Try Electromix Tech to create a stunning online store. Try Electromix Tech to create a stunning online store. View Pro Demo at https://preview.sellerthemes.com/pro/electromix-tech/
+Template: electromix
+Version: 1.2
+Tested up to: 6.9
+Requires PHP: 5.6
+License: GPLv3 or later
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: electromix-tech
+Slug: electromix-tech
+Tags: one-column, two-columns, right-sidebar, flexible-header, custom-background, custom-colors, custom-header, custom-menu,  custom-logo, featured-image-header, featured-images, footer-widgets, full-width-template, sticky-post, theme-options, threaded-comments, translation-ready, blog, e-commerce, portfolio, editor-style, grid-layout
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+
+*/
+
+.above-header:has(.widget-right:empty):has(.widget-left:empty) {
+	display: none;
+}
+.header-search-form input::placeholder {
+	color: #ffffff;
+}
+.header-three .nav-area .navigation-content {
+    grid-template-columns: auto 1fr auto;
+}
+.header-three .nav-area .product-category-browse {
+	margin-right: 15px;
+}
+a.wp-block-latest-posts__post-title:hover,
+a.wp-block-latest-posts__post-title:focus {
+ 	        color: inherit;
+}

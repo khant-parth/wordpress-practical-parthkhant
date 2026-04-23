@@ -1,0 +1,25 @@
+/*
+Theme Name: Electromix
+Theme URI: https://sellerthemes.com/electromix-free
+Author: Seller Themes
+Author URI: https://sellerthemes.com/
+Description: Electromix is a modern and feature-rich WooCommerce WordPress theme crafted for electronics stores, gadget shops, and tech-focused online businesses. It comes with a clean, conversion-focused design that helps showcase products like mobiles, laptops, accessories, and home appliances in a professional way. Built for performance and ease of use, Electromix offers fast loading speed, full responsiveness across all devices, and seamless WooCommerce integration for managing products and orders effortlessly. With one-click demo import and easy customization options, you can quickly set up and personalize your store without any coding knowledge. Whether you’re starting a new online shop or upgrading an existing one, Electromix provides the perfect balance of design, functionality, and user experience to grow your eCommerce business. View Pro Demo: https://preview.sellerthemes.com/pro/electromix/ and Electromix Pro Details: https://sellerthemes.com/electromix-premium/
+Version: 1.9
+Tested up to: 6.9
+Requires PHP: 5.6
+Requires at Least: 4.7
+License: GPLv3 or later
+License URI:  https://www.gnu.org/licenses/gpl-3.0.html
+Text Domain: electromix
+Slug: electromix
+Tags: one-column, two-columns, right-sidebar, flexible-header, custom-background, custom-colors, custom-header, custom-menu,  custom-logo, featured-image-header, featured-images, footer-widgets, full-width-template, sticky-post, theme-options, threaded-comments, translation-ready, blog, e-commerce, portfolio, editor-style, grid-layout
+
+This theme, like WordPress, is licensed under the GPL.
+Use it to make something cool, have fun, and share what you've learned with others.
+
+*/
+
+a.wp-block-latest-posts__post-title:hover,
+a.wp-block-latest-posts__post-title:focus {
+ 	        color: inherit;
+}
